@@ -30,9 +30,3 @@ describe.runIf(run)("providers integration (local CLIs)", () => {
     });
   }
 });
-
-describe("providers integration skip hint", () => {
-  it.runIf(!run)("skipped without AGENT_CONSOLE_INTEGRATION=1", () => {
-    expect(true).toBe(true);
-  });
-});
